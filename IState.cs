@@ -8,5 +8,9 @@ namespace FaresSadek_ScaryMazeCHICA
 {
     public interface IState
     {
+        string Name { get; }
+        void Eat_Apple(Player player);
+        void Take_Diamond(Player player);
+        void Hit_Ghost(Player player);
     }
 }

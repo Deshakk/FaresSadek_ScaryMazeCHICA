@@ -8,5 +8,10 @@ namespace FaresSadek_ScaryMazeCHICA
 {
     public enum Direction
     {
+        NONE,
+        UP,
+        DOWN,
+        LEFT,
+        RIGHT
     }
 }
